@@ -1,0 +1,769 @@
+seed,fold,model,target_axis,supported_train_groups,pooled_train_encounters,reweigh_factor_max,reweigh_factor_min,combined_weight_max,combined_weight_min,support_group,train_n,train_positive_n,train_negative_n,used_as_mitigation_group
+20261028,1,random_forest,gender,2.0,1.0,1.0077250105763709,0.888404847690796,1.0077268523292626,0.8884064713700538,,,,,
+20261028,1,random_forest,gender,,,,,,,Female,32939.0,3700.0,29239.0,True
+20261028,1,random_forest,gender,,,,,,,Male,28120.0,3114.0,25006.0,True
+20261028,1,random_forest,gender,,,,,,,Missing/Unknown,1.0,0.0,1.0,False
+20261028,1,random_forest,race,4.0,1281.0,1.3421045308691004,0.968974468709303,1.3421045308691004,0.968974468709303,,,,,
+20261028,1,random_forest,race,,,,,,,AfricanAmerican,11662.0,1333.0,10329.0,True
+20261028,1,random_forest,race,,,,,,,Asian,384.0,45.0,339.0,False
+20261028,1,random_forest,race,,,,,,,Caucasian,45550.0,5122.0,40428.0,True
+20261028,1,random_forest,race,,,,,,,Hispanic,1208.0,118.0,1090.0,True
+20261028,1,random_forest,race,,,,,,,Missing/Unknown,1359.0,113.0,1246.0,True
+20261028,1,random_forest,race,,,,,,,Other,897.0,83.0,814.0,False
+20261028,1,random_forest,age,8.0,530.0,2.3658172289551263,0.8868106268899114,2.3658172289551263,0.8868106268899114,,,,,
+20261028,1,random_forest,age,,,,,,,[0-10),105.0,2.0,103.0,False
+20261028,1,random_forest,age,,,,,,,[10-20),425.0,23.0,402.0,False
+20261028,1,random_forest,age,,,,,,,[20-30),962.0,121.0,841.0,True
+20261028,1,random_forest,age,,,,,,,[30-40),2264.0,233.0,2031.0,True
+20261028,1,random_forest,age,,,,,,,[40-50),5952.0,677.0,5275.0,True
+20261028,1,random_forest,age,,,,,,,[50-60),10311.0,984.0,9327.0,True
+20261028,1,random_forest,age,,,,,,,[60-70),13470.0,1479.0,11991.0,True
+20261028,1,random_forest,age,,,,,,,[70-80),15572.0,1805.0,13767.0,True
+20261028,1,random_forest,age,,,,,,,[80-90),10283.0,1294.0,8989.0,True
+20261028,1,random_forest,age,,,,,,,[90-100),1716.0,196.0,1520.0,True
+20261028,1,random_forest,race_x_gender,4.0,3848.0,1.1961508247515802,0.9496236338678263,1.1961508247515802,0.9496236338678263,,,,,
+20261028,1,random_forest,race_x_gender,,,,,,,AfricanAmerican × Female,7203.0,809.0,6394.0,True
+20261028,1,random_forest,race_x_gender,,,,,,,AfricanAmerican × Male,4459.0,524.0,3935.0,True
+20261028,1,random_forest,race_x_gender,,,,,,,Asian × Female,181.0,14.0,167.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Asian × Male,203.0,31.0,172.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Caucasian × Female,23748.0,2713.0,21035.0,True
+20261028,1,random_forest,race_x_gender,,,,,,,Caucasian × Male,21802.0,2409.0,19393.0,True
+20261028,1,random_forest,race_x_gender,,,,,,,Hispanic × Female,670.0,66.0,604.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Hispanic × Male,538.0,52.0,486.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Missing/Unknown × Female,668.0,53.0,615.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Missing/Unknown × Male,690.0,60.0,630.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Other × Female,469.0,45.0,424.0,False
+20261028,1,random_forest,race_x_gender,,,,,,,Other × Male,428.0,38.0,390.0,False
+20261028,1,random_forest,race_x_gender_x_age,17.0,10778.0,1.1667043868819802,0.8158364047459288,1.1667043868819802,0.8158364047459288,,,,,
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),6.0,0.0,6.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),82.0,5.0,77.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),225.0,22.0,203.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),450.0,46.0,404.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),980.0,123.0,857.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1533.0,152.0,1381.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1482.0,163.0,1319.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1506.0,182.0,1324.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),781.0,96.0,685.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),158.0,20.0,138.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),4.0,0.0,4.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),45.0,3.0,42.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),104.0,12.0,92.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),281.0,40.0,241.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),753.0,103.0,650.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1021.0,99.0,922.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1089.0,137.0,952.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),803.0,91.0,712.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),315.0,37.0,278.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),44.0,2.0,42.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),2.0,0.0,2.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),8.0,0.0,8.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),13.0,1.0,12.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),21.0,0.0,21.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),50.0,3.0,47.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),50.0,7.0,43.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),31.0,3.0,28.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),5.0,0.0,5.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [0-10),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [20-30),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),3.0,0.0,3.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),18.0,0.0,18.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),37.0,3.0,34.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),62.0,12.0,50.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),61.0,13.0,48.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),19.0,3.0,16.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),49.0,1.0,48.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),154.0,9.0,145.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),377.0,64.0,313.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),703.0,76.0,627.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1790.0,193.0,1597.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3245.0,325.0,2920.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4739.0,506.0,4233.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6430.0,738.0,5692.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5211.0,675.0,4536.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),1050.0,126.0,924.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),39.0,1.0,38.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),113.0,5.0,108.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),177.0,17.0,160.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),605.0,56.0,549.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1960.0,215.0,1745.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3816.0,365.0,3451.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5224.0,579.0,4645.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),5950.0,697.0,5253.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3524.0,428.0,3096.0,True
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),394.0,46.0,348.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),13.0,0.0,13.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),21.0,1.0,20.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),60.0,4.0,56.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),97.0,9.0,88.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),134.0,9.0,125.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),154.0,20.0,134.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),130.0,15.0,115.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),52.0,8.0,44.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),8.0,0.0,8.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),6.0,0.0,6.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),15.0,0.0,15.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),46.0,2.0,44.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),105.0,13.0,92.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),109.0,7.0,102.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),144.0,14.0,130.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),90.0,12.0,78.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),21.0,4.0,17.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),2.0,0.0,2.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [0-10),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),19.0,3.0,16.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),27.0,1.0,26.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),49.0,2.0,47.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),108.0,7.0,101.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),128.0,9.0,119.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),182.0,15.0,167.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),134.0,16.0,118.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),19.0,0.0,19.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),4.0,0.0,4.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),4.0,1.0,3.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),26.0,0.0,26.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),88.0,11.0,77.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),114.0,6.0,108.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),163.0,11.0,152.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),176.0,16.0,160.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),97.0,13.0,84.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),18.0,2.0,16.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [60-70),1.0,0.0,1.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [10-20),3.0,1.0,2.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [20-30),11.0,1.0,10.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [30-40),37.0,6.0,31.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [40-50),43.0,1.0,42.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [50-60),76.0,4.0,72.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [60-70),112.0,13.0,99.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [70-80),103.0,12.0,91.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [80-90),71.0,7.0,64.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [90-100),13.0,0.0,13.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [0-10),3.0,0.0,3.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [10-20),2.0,0.0,2.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [20-30),8.0,0.0,8.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [30-40),18.0,2.0,16.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [40-50),56.0,6.0,50.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [50-60),97.0,7.0,90.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [60-70),122.0,12.0,110.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [70-80),91.0,7.0,84.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [80-90),27.0,4.0,23.0,False
+20261028,1,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [90-100),4.0,0.0,4.0,False
+20261028,2,random_forest,gender,2.0,3.0,1.0259532461358976,0.8884157426666885,1.0259588710859613,0.8884206135457536,,,,,
+20261028,2,random_forest,gender,,,,,,,Female,32680.0,3727.0,28953.0,True
+20261028,2,random_forest,gender,,,,,,,Male,28374.0,3086.0,25288.0,True
+20261028,2,random_forest,gender,,,,,,,Missing/Unknown,3.0,0.0,3.0,False
+20261028,2,random_forest,race,4.0,1277.0,1.316096463725933,0.9707172837573991,1.3160964637259336,0.9707172837573995,,,,,
+20261028,2,random_forest,race,,,,,,,AfricanAmerican,11306.0,1221.0,10085.0,True
+20261028,2,random_forest,race,,,,,,,Asian,390.0,49.0,341.0,False
+20261028,2,random_forest,race,,,,,,,Caucasian,45964.0,5210.0,40754.0,True
+20261028,2,random_forest,race,,,,,,,Hispanic,1189.0,131.0,1058.0,True
+20261028,2,random_forest,race,,,,,,,Missing/Unknown,1321.0,112.0,1209.0,True
+20261028,2,random_forest,race,,,,,,,Other,887.0,90.0,797.0,False
+20261028,2,random_forest,age,8.0,509.0,2.5816539537570704,0.7041107883627313,2.58165395375707,0.7041107883627312,,,,,
+20261028,2,random_forest,age,,,,,,,[0-10),100.0,3.0,97.0,False
+20261028,2,random_forest,age,,,,,,,[10-20),409.0,19.0,390.0,False
+20261028,2,random_forest,age,,,,,,,[20-30),997.0,158.0,839.0,True
+20261028,2,random_forest,age,,,,,,,[30-40),2290.0,256.0,2034.0,True
+20261028,2,random_forest,age,,,,,,,[40-50),5833.0,593.0,5240.0,True
+20261028,2,random_forest,age,,,,,,,[50-60),10258.0,1011.0,9247.0,True
+20261028,2,random_forest,age,,,,,,,[60-70),13485.0,1501.0,11984.0,True
+20261028,2,random_forest,age,,,,,,,[70-80),15592.0,1832.0,13760.0,True
+20261028,2,random_forest,age,,,,,,,[80-90),10437.0,1250.0,9187.0,True
+20261028,2,random_forest,age,,,,,,,[90-100),1656.0,190.0,1466.0,True
+20261028,2,random_forest,race_x_gender,4.0,3787.0,1.1062030956053683,0.958491492412248,1.1062030956053681,0.9584914924122477,,,,,
+20261028,2,random_forest,race_x_gender,,,,,,,AfricanAmerican × Female,6896.0,763.0,6133.0,True
+20261028,2,random_forest,race_x_gender,,,,,,,AfricanAmerican × Male,4410.0,458.0,3952.0,True
+20261028,2,random_forest,race_x_gender,,,,,,,Asian × Female,189.0,18.0,171.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Asian × Male,201.0,31.0,170.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Caucasian × Female,23854.0,2777.0,21077.0,True
+20261028,2,random_forest,race_x_gender,,,,,,,Caucasian × Male,22110.0,2433.0,19677.0,True
+20261028,2,random_forest,race_x_gender,,,,,,,Hispanic × Female,655.0,66.0,589.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Hispanic × Male,534.0,65.0,469.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Missing/Unknown × Female,665.0,57.0,608.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Missing/Unknown × Male,654.0,55.0,599.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,2.0,0.0,2.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Other × Female,421.0,46.0,375.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Other × Male,465.0,44.0,421.0,False
+20261028,2,random_forest,race_x_gender,,,,,,,Other × Missing/Unknown,1.0,0.0,1.0,False
+20261028,2,random_forest,race_x_gender_x_age,16.0,11336.0,1.2535231489137333,0.9052587493431812,1.2535231489137333,0.9052587493431812,,,,,
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),6.0,0.0,6.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),77.0,3.0,74.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),244.0,41.0,203.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),447.0,49.0,398.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),927.0,99.0,828.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1393.0,124.0,1269.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1444.0,167.0,1277.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1453.0,176.0,1277.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),751.0,88.0,663.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),154.0,16.0,138.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),4.0,0.0,4.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),49.0,3.0,46.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),94.0,10.0,84.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),297.0,37.0,260.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),734.0,81.0,653.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1037.0,110.0,927.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1066.0,106.0,960.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),789.0,80.0,709.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),297.0,30.0,267.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),43.0,1.0,42.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),1.0,0.0,1.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),1.0,0.0,1.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),9.0,0.0,9.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),16.0,3.0,13.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),25.0,2.0,23.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),42.0,2.0,40.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),61.0,9.0,52.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),32.0,2.0,30.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),2.0,0.0,2.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),3.0,0.0,3.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),16.0,0.0,16.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),54.0,7.0,47.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),46.0,9.0,37.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),54.0,12.0,42.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),22.0,3.0,19.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),6.0,0.0,6.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),43.0,1.0,42.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),131.0,6.0,125.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),400.0,78.0,322.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),702.0,76.0,626.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1750.0,191.0,1559.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3337.0,370.0,2967.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4786.0,522.0,4264.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6305.0,751.0,5554.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5395.0,665.0,4730.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),1005.0,117.0,888.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),40.0,2.0,38.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),128.0,6.0,122.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),189.0,28.0,161.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),613.0,75.0,538.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1962.0,180.0,1782.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3798.0,360.0,3438.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5313.0,616.0,4697.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),6146.0,718.0,5428.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3531.0,403.0,3128.0,True
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),390.0,45.0,345.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),2.0,0.0,2.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),6.0,0.0,6.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),28.0,0.0,28.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),64.0,5.0,59.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),98.0,10.0,88.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),124.0,9.0,115.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),146.0,19.0,127.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),133.0,15.0,118.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),48.0,7.0,41.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),6.0,1.0,5.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),3.0,0.0,3.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),9.0,0.0,9.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),48.0,4.0,44.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),109.0,14.0,95.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),110.0,10.0,100.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),126.0,9.0,117.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),93.0,16.0,77.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),31.0,9.0,22.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),5.0,3.0,2.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [0-10),1.0,0.0,1.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),3.0,0.0,3.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),15.0,0.0,15.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),30.0,1.0,29.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),55.0,1.0,54.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),92.0,5.0,87.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),112.0,7.0,105.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),179.0,17.0,162.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),158.0,23.0,135.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),20.0,3.0,17.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),3.0,0.0,3.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),7.0,1.0,6.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),15.0,0.0,15.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),68.0,7.0,61.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),119.0,5.0,114.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),159.0,15.0,144.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),182.0,16.0,166.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),85.0,7.0,78.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),16.0,4.0,12.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [60-70),1.0,0.0,1.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [10-20),3.0,1.0,2.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [20-30),1.0,0.0,1.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [30-40),37.0,6.0,31.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [40-50),36.0,1.0,35.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [50-60),69.0,2.0,67.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [60-70),104.0,14.0,90.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [70-80),105.0,13.0,92.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [80-90),59.0,9.0,50.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [90-100),7.0,0.0,7.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [0-10),4.0,0.0,4.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [10-20),5.0,0.0,5.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [20-30),9.0,0.0,9.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [30-40),25.0,3.0,22.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [40-50),62.0,6.0,56.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [50-60),100.0,7.0,93.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [60-70),140.0,15.0,125.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [70-80),90.0,9.0,81.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [80-90),28.0,4.0,24.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [90-100),2.0,0.0,2.0,False
+20261028,2,random_forest,race_x_gender_x_age,,,,,,,Other × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261028,3,random_forest,gender,2.0,2.0,1.0024353831434687,0.888404847690796,1.002439047320939,0.8884080950552468,,,,,
+20261028,3,random_forest,gender,,,,,,,Female,32879.0,3677.0,29202.0,True
+20261028,3,random_forest,gender,,,,,,,Male,28179.0,3137.0,25042.0,True
+20261028,3,random_forest,gender,,,,,,,Missing/Unknown,2.0,0.0,2.0,False
+20261028,3,random_forest,race,4.0,1293.0,1.430071211073504,0.963598988404437,1.4300712110735039,0.9635989884044368,,,,,
+20261028,3,random_forest,race,,,,,,,AfricanAmerican,11487.0,1290.0,10197.0,True
+20261028,3,random_forest,race,,,,,,,Asian,381.0,43.0,338.0,False
+20261028,3,random_forest,race,,,,,,,Caucasian,45644.0,5160.0,40484.0,True
+20261028,3,random_forest,race,,,,,,,Hispanic,1252.0,132.0,1120.0,True
+20261028,3,random_forest,race,,,,,,,Missing/Unknown,1384.0,108.0,1276.0,True
+20261028,3,random_forest,race,,,,,,,Other,912.0,81.0,831.0,False
+20261028,3,random_forest,age,8.0,514.0,2.7314242041395667,0.7506633911999128,2.7314242041395667,0.7506633911999128,,,,,
+20261028,3,random_forest,age,,,,,,,[0-10),103.0,0.0,103.0,False
+20261028,3,random_forest,age,,,,,,,[10-20),411.0,21.0,390.0,False
+20261028,3,random_forest,age,,,,,,,[20-30),1009.0,150.0,859.0,True
+20261028,3,random_forest,age,,,,,,,[30-40),2229.0,231.0,1998.0,True
+20261028,3,random_forest,age,,,,,,,[40-50),5758.0,610.0,5148.0,True
+20261028,3,random_forest,age,,,,,,,[50-60),10305.0,1004.0,9301.0,True
+20261028,3,random_forest,age,,,,,,,[60-70),13523.0,1509.0,12014.0,True
+20261028,3,random_forest,age,,,,,,,[70-80),15719.0,1870.0,13849.0,True
+20261028,3,random_forest,age,,,,,,,[80-90),10315.0,1250.0,9065.0,True
+20261028,3,random_forest,age,,,,,,,[90-100),1688.0,169.0,1519.0,True
+20261028,3,random_forest,race_x_gender,4.0,3929.0,1.2045531687441287,0.9556257844247531,1.2045531687441289,0.9556257844247532,,,,,
+20261028,3,random_forest,race_x_gender,,,,,,,AfricanAmerican × Female,6957.0,761.0,6196.0,True
+20261028,3,random_forest,race_x_gender,,,,,,,AfricanAmerican × Male,4530.0,529.0,4001.0,True
+20261028,3,random_forest,race_x_gender,,,,,,,Asian × Female,178.0,13.0,165.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Asian × Male,203.0,30.0,173.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Caucasian × Female,23916.0,2737.0,21179.0,True
+20261028,3,random_forest,race_x_gender,,,,,,,Caucasian × Male,21728.0,2423.0,19305.0,True
+20261028,3,random_forest,race_x_gender,,,,,,,Hispanic × Female,677.0,62.0,615.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Hispanic × Male,575.0,70.0,505.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Missing/Unknown × Female,681.0,55.0,626.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Missing/Unknown × Male,702.0,53.0,649.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Other × Female,470.0,49.0,421.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Other × Male,441.0,32.0,409.0,False
+20261028,3,random_forest,race_x_gender,,,,,,,Other × Missing/Unknown,1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,17.0,10639.0,1.2338197756789808,0.852462969028642,1.2338197756789808,0.852462969028642,,,,,
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),7.0,0.0,7.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),76.0,4.0,72.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),202.0,18.0,184.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),450.0,48.0,402.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),884.0,108.0,776.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1454.0,135.0,1319.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1472.0,161.0,1311.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1435.0,178.0,1257.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),805.0,90.0,715.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),172.0,19.0,153.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),5.0,0.0,5.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),54.0,3.0,51.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),112.0,16.0,96.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),276.0,27.0,249.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),747.0,92.0,655.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1092.0,125.0,967.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1100.0,144.0,956.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),804.0,84.0,720.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),302.0,35.0,267.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),38.0,3.0,35.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),4.0,0.0,4.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),7.0,0.0,7.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),12.0,2.0,10.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),25.0,0.0,25.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),48.0,3.0,45.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),49.0,5.0,44.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),29.0,3.0,26.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),2.0,0.0,2.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [0-10),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [20-30),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),3.0,0.0,3.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),20.0,0.0,20.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),39.0,4.0,35.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),55.0,11.0,44.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),64.0,12.0,52.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),15.0,3.0,12.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),5.0,0.0,5.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),47.0,0.0,47.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),143.0,7.0,136.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),394.0,85.0,309.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),706.0,70.0,636.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1751.0,172.0,1579.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3314.0,360.0,2954.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4775.0,522.0,4253.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6549.0,778.0,5771.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5245.0,641.0,4604.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),992.0,102.0,890.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),40.0,0.0,40.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),114.0,6.0,108.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),217.0,30.0,187.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),583.0,68.0,515.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1902.0,189.0,1713.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3737.0,338.0,3399.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5199.0,585.0,4614.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),6029.0,741.0,5288.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3491.0,426.0,3065.0,True
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),416.0,40.0,376.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),7.0,0.0,7.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),25.0,0.0,25.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),62.0,4.0,58.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),102.0,10.0,92.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),129.0,6.0,123.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),170.0,24.0,146.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),124.0,11.0,113.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),52.0,6.0,46.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),5.0,1.0,4.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),6.0,0.0,6.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),17.0,0.0,17.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),50.0,6.0,44.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),115.0,21.0,94.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),112.0,9.0,103.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),135.0,13.0,122.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),108.0,14.0,94.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),30.0,7.0,23.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),2.0,0.0,2.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [0-10),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),2.0,0.0,2.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),16.0,0.0,16.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),27.0,2.0,25.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),59.0,2.0,57.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),94.0,7.0,87.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),127.0,8.0,119.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),184.0,14.0,170.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),149.0,21.0,128.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),22.0,1.0,21.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),5.0,0.0,5.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),21.0,0.0,21.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),77.0,9.0,68.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),122.0,5.0,117.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),164.0,7.0,157.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),187.0,16.0,171.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),108.0,13.0,95.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),17.0,3.0,14.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [60-70),1.0,0.0,1.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [10-20),4.0,1.0,3.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [20-30),8.0,1.0,7.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [30-40),32.0,6.0,26.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [40-50),36.0,1.0,35.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [50-60),80.0,5.0,75.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [60-70),130.0,21.0,109.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [70-80),102.0,9.0,93.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [80-90),67.0,5.0,62.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [90-100),11.0,0.0,11.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [10-20),3.0,0.0,3.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [20-30),8.0,0.0,8.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [30-40),12.0,0.0,12.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [40-50),53.0,4.0,49.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [50-60),107.0,10.0,97.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [60-70),147.0,10.0,137.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [70-80),83.0,8.0,75.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [80-90),22.0,0.0,22.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [90-100),6.0,0.0,6.0,False
+20261028,3,random_forest,race_x_gender_x_age,,,,,,,Other × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261028,4,random_forest,gender,2.0,1.0,1.0142828565162354,0.8883884703570258,1.014284710526521,0.8883900942446338,,,,,
+20261028,4,random_forest,gender,,,,,,,Female,32951.0,3722.0,29229.0,True
+20261028,4,random_forest,gender,,,,,,,Male,28108.0,3093.0,25015.0,True
+20261028,4,random_forest,gender,,,,,,,Missing/Unknown,1.0,0.0,1.0,False
+20261028,4,random_forest,race,4.0,1288.0,1.277536930210902,0.973431986902279,1.2775369302109019,0.9734319869022787,,,,,
+20261028,4,random_forest,race,,,,,,,AfricanAmerican,11449.0,1259.0,10190.0,True
+20261028,4,random_forest,race,,,,,,,Asian,395.0,47.0,348.0,False
+20261028,4,random_forest,race,,,,,,,Caucasian,45734.0,5202.0,40532.0,True
+20261028,4,random_forest,race,,,,,,,Hispanic,1204.0,113.0,1091.0,True
+20261028,4,random_forest,race,,,,,,,Missing/Unknown,1385.0,121.0,1264.0,True
+20261028,4,random_forest,race,,,,,,,Other,893.0,73.0,820.0,False
+20261028,4,random_forest,age,8.0,507.0,2.357793563707828,0.8439548741464888,2.357793563707828,0.8439548741464888,,,,,
+20261028,4,random_forest,age,,,,,,,[0-10),93.0,2.0,91.0,False
+20261028,4,random_forest,age,,,,,,,[10-20),414.0,22.0,392.0,False
+20261028,4,random_forest,age,,,,,,,[20-30),983.0,130.0,853.0,True
+20261028,4,random_forest,age,,,,,,,[30-40),2215.0,247.0,1968.0,True
+20261028,4,random_forest,age,,,,,,,[40-50),5638.0,578.0,5060.0,True
+20261028,4,random_forest,age,,,,,,,[50-60),10443.0,1021.0,9422.0,True
+20261028,4,random_forest,age,,,,,,,[60-70),13431.0,1499.0,11932.0,True
+20261028,4,random_forest,age,,,,,,,[70-80),15701.0,1877.0,13824.0,True
+20261028,4,random_forest,age,,,,,,,[80-90),10412.0,1247.0,9165.0,True
+20261028,4,random_forest,age,,,,,,,[90-100),1730.0,192.0,1538.0,True
+20261028,4,random_forest,race_x_gender,4.0,3877.0,1.2223669503553976,0.9613783900107817,1.2223669503553976,0.9613783900107817,,,,,
+20261028,4,random_forest,race_x_gender,,,,,,,AfricanAmerican × Female,7026.0,764.0,6262.0,True
+20261028,4,random_forest,race_x_gender,,,,,,,AfricanAmerican × Male,4423.0,495.0,3928.0,True
+20261028,4,random_forest,race_x_gender,,,,,,,Asian × Female,192.0,16.0,176.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Asian × Male,203.0,31.0,172.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Caucasian × Female,23920.0,2777.0,21143.0,True
+20261028,4,random_forest,race_x_gender,,,,,,,Caucasian × Male,21814.0,2425.0,19389.0,True
+20261028,4,random_forest,race_x_gender,,,,,,,Hispanic × Female,661.0,61.0,600.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Hispanic × Male,543.0,52.0,491.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Missing/Unknown × Female,683.0,58.0,625.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Missing/Unknown × Male,701.0,63.0,638.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,1.0,0.0,1.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Other × Female,469.0,46.0,423.0,False
+20261028,4,random_forest,race_x_gender,,,,,,,Other × Male,424.0,27.0,397.0,False
+20261028,4,random_forest,race_x_gender_x_age,16.0,11563.0,1.2761783428169522,0.8273690505872211,1.2761783428169522,0.8273690505872211,,,,,
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),4.0,0.0,4.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),67.0,0.0,67.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),189.0,20.0,169.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),427.0,40.0,387.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),952.0,106.0,846.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1475.0,129.0,1346.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1465.0,164.0,1301.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1490.0,201.0,1289.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),787.0,83.0,704.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),170.0,21.0,149.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),4.0,0.0,4.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),40.0,3.0,37.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),105.0,13.0,92.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),273.0,35.0,238.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),731.0,97.0,634.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1008.0,86.0,922.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1058.0,119.0,939.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),833.0,99.0,734.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),321.0,40.0,281.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),50.0,3.0,47.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),2.0,0.0,2.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),4.0,0.0,4.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),4.0,0.0,4.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),16.0,3.0,13.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),33.0,2.0,31.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),45.0,2.0,43.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),48.0,7.0,41.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),37.0,2.0,35.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),2.0,0.0,2.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [0-10),1.0,0.0,1.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),2.0,0.0,2.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),18.0,0.0,18.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),49.0,6.0,43.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),50.0,11.0,39.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),61.0,11.0,50.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),18.0,3.0,15.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),4.0,0.0,4.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),47.0,1.0,46.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),152.0,9.0,143.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),385.0,70.0,315.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),727.0,97.0,630.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1645.0,150.0,1495.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3448.0,381.0,3067.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4749.0,539.0,4210.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6393.0,755.0,5638.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5345.0,651.0,4694.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),1029.0,124.0,905.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),32.0,1.0,31.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),125.0,9.0,116.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),200.0,21.0,179.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),601.0,65.0,536.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1884.0,190.0,1694.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3795.0,375.0,3420.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5188.0,581.0,4607.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),6070.0,726.0,5344.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3511.0,417.0,3094.0,True
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),408.0,40.0,368.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),1.0,0.0,1.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),12.0,0.0,12.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),33.0,1.0,32.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),52.0,0.0,52.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),94.0,7.0,87.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),127.0,8.0,119.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),162.0,25.0,137.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),122.0,14.0,108.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),50.0,5.0,45.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),8.0,1.0,7.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),5.0,0.0,5.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),16.0,0.0,16.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),44.0,3.0,41.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),87.0,10.0,77.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),102.0,8.0,94.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),144.0,9.0,135.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),107.0,15.0,92.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),37.0,7.0,30.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),1.0,0.0,1.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),27.0,3.0,24.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),19.0,1.0,18.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),54.0,1.0,53.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),94.0,8.0,86.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),134.0,10.0,124.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),192.0,14.0,178.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),134.0,19.0,115.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),29.0,2.0,27.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),4.0,0.0,4.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),6.0,1.0,5.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),21.0,0.0,21.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),79.0,11.0,68.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),129.0,5.0,124.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),164.0,10.0,154.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),191.0,18.0,173.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),94.0,17.0,77.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),13.0,1.0,12.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [10-20),3.0,1.0,2.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [20-30),10.0,1.0,9.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [30-40),29.0,5.0,24.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [40-50),38.0,1.0,37.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [50-60),84.0,5.0,79.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [60-70),135.0,19.0,116.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [70-80),104.0,12.0,92.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [80-90),52.0,2.0,50.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [90-100),14.0,0.0,14.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [0-10),3.0,0.0,3.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [10-20),4.0,0.0,4.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [20-30),8.0,0.0,8.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [30-40),16.0,1.0,15.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [40-50),40.0,2.0,38.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [50-60),99.0,8.0,91.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [60-70),137.0,10.0,127.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [70-80),89.0,5.0,84.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [80-90),26.0,1.0,25.0,False
+20261028,4,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [90-100),2.0,0.0,2.0,False
+20261028,5,random_forest,gender,2.0,3.0,1.009409374602323,0.8883884703570258,1.0094149099286647,0.8883933420376594,,,,,
+20261028,5,random_forest,gender,,,,,,,Female,32867.0,3698.0,29169.0,True
+20261028,5,random_forest,gender,,,,,,,Male,28190.0,3117.0,25073.0,True
+20261028,5,random_forest,gender,,,,,,,Missing/Unknown,3.0,0.0,3.0,False
+20261028,5,random_forest,race,4.0,1274.0,1.2881068339123571,0.972667936440663,1.2881068339123574,0.9726679364406632,,,,,
+20261028,5,random_forest,race,,,,,,,AfricanAmerican,11540.0,1312.0,10228.0,True
+20261028,5,random_forest,race,,,,,,,Asian,377.0,33.0,344.0,False
+20261028,5,random_forest,race,,,,,,,Caucasian,45574.0,5117.0,40457.0,True
+20261028,5,random_forest,race,,,,,,,Hispanic,1264.0,143.0,1121.0,True
+20261028,5,random_forest,race,,,,,,,Missing/Unknown,1408.0,122.0,1286.0,True
+20261028,5,random_forest,race,,,,,,,Other,897.0,88.0,809.0,False
+20261028,5,random_forest,age,8.0,478.0,2.2229296320559015,0.8712900055999915,2.2229296320559015,0.8712900055999915,,,,,
+20261028,5,random_forest,age,,,,,,,[0-10),93.0,3.0,90.0,False
+20261028,5,random_forest,age,,,,,,,[10-20),385.0,21.0,364.0,False
+20261028,5,random_forest,age,,,,,,,[20-30),968.0,124.0,844.0,True
+20261028,5,random_forest,age,,,,,,,[30-40),2284.0,261.0,2023.0,True
+20261028,5,random_forest,age,,,,,,,[40-50),5763.0,570.0,5193.0,True
+20261028,5,random_forest,age,,,,,,,[50-60),10398.0,1031.0,9367.0,True
+20261028,5,random_forest,age,,,,,,,[60-70),13582.0,1528.0,12054.0,True
+20261028,5,random_forest,age,,,,,,,[70-80),15652.0,1813.0,13839.0,True
+20261028,5,random_forest,age,,,,,,,[80-90),10264.0,1270.0,8994.0,True
+20261028,5,random_forest,age,,,,,,,[90-100),1671.0,194.0,1477.0,True
+20261028,5,random_forest,race_x_gender,4.0,3946.0,1.1409821139149634,0.9484882058569286,1.1409821139149634,0.9484882058569286,,,,,
+20261028,5,random_forest,race_x_gender,,,,,,,AfricanAmerican × Female,7019.0,780.0,6239.0,True
+20261028,5,random_forest,race_x_gender,,,,,,,AfricanAmerican × Male,4521.0,532.0,3989.0,True
+20261028,5,random_forest,race_x_gender,,,,,,,Asian × Female,212.0,19.0,193.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Asian × Male,165.0,14.0,151.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Caucasian × Female,23834.0,2728.0,21106.0,True
+20261028,5,random_forest,race_x_gender,,,,,,,Caucasian × Male,21740.0,2389.0,19351.0,True
+20261028,5,random_forest,race_x_gender,,,,,,,Hispanic × Female,667.0,64.0,603.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Hispanic × Male,597.0,79.0,518.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Missing/Unknown × Female,705.0,59.0,646.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Missing/Unknown × Male,701.0,63.0,638.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,2.0,0.0,2.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Other × Female,430.0,48.0,382.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Other × Male,466.0,40.0,426.0,False
+20261028,5,random_forest,race_x_gender,,,,,,,Other × Missing/Unknown,1.0,0.0,1.0,False
+20261028,5,random_forest,race_x_gender_x_age,18.0,9858.0,1.2567587268468994,0.8850794300687846,1.2567587268468994,0.8850794300687846,,,,,
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),4.0,0.0,4.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),66.0,3.0,63.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),204.0,22.0,182.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),459.0,57.0,402.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),848.0,80.0,768.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1484.0,146.0,1338.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1499.0,174.0,1325.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1483.0,175.0,1308.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),793.0,100.0,693.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),179.0,23.0,156.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),5.0,0.0,5.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),48.0,4.0,44.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),93.0,13.0,80.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),298.0,41.0,257.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),740.0,83.0,657.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1091.0,124.0,967.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1039.0,128.0,911.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),857.0,100.0,757.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),310.0,38.0,272.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),40.0,1.0,39.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),2.0,0.0,2.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),5.0,0.0,5.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),6.0,0.0,6.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),20.0,3.0,17.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),35.0,2.0,33.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),52.0,3.0,49.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),51.0,6.0,45.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),36.0,5.0,31.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),4.0,0.0,4.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [0-10),1.0,0.0,1.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),3.0,0.0,3.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),17.0,0.0,17.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),38.0,0.0,38.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),43.0,5.0,38.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),49.0,7.0,42.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),11.0,2.0,9.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),3.0,0.0,3.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),37.0,1.0,36.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),142.0,9.0,133.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),388.0,61.0,327.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),743.0,80.0,663.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1771.0,184.0,1587.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3335.0,352.0,2983.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4813.0,547.0,4266.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6478.0,735.0,5743.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5159.0,643.0,4516.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),968.0,116.0,852.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),40.0,2.0,38.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),105.0,5.0,100.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),192.0,23.0,169.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),575.0,65.0,510.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1948.0,173.0,1775.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3748.0,358.0,3390.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5309.0,585.0,4724.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),5916.0,713.0,5203.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3511.0,420.0,3091.0,True
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),396.0,45.0,351.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),1.0,0.0,1.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),5.0,0.0,5.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),23.0,0.0,23.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),59.0,3.0,56.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),99.0,10.0,89.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),137.0,10.0,127.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),138.0,18.0,120.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),137.0,17.0,120.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),59.0,6.0,53.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),9.0,0.0,9.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),7.0,0.0,7.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),13.0,0.0,13.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),52.0,6.0,46.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),105.0,18.0,87.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),117.0,10.0,107.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),144.0,16.0,128.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),111.0,14.0,97.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),43.0,12.0,31.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),5.0,3.0,2.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [0-10),1.0,0.0,1.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),2.0,0.0,2.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),25.0,3.0,22.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),25.0,2.0,23.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),54.0,2.0,52.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),100.0,7.0,93.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),130.0,9.0,121.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),194.0,14.0,180.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),144.0,19.0,125.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),30.0,3.0,27.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),4.0,0.0,4.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),7.0,1.0,6.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),23.0,0.0,23.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),76.0,10.0,66.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),113.0,6.0,107.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),175.0,14.0,161.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),176.0,16.0,160.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),109.0,13.0,96.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),18.0,3.0,15.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [60-70),1.0,0.0,1.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [20-30),9.0,1.0,8.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [30-40),28.0,5.0,23.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [40-50),31.0,1.0,30.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [50-60),83.0,5.0,78.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [60-70),112.0,17.0,95.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [70-80),97.0,11.0,86.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [80-90),57.0,8.0,49.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Female × [90-100),13.0,0.0,13.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [0-10),3.0,0.0,3.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [10-20),4.0,0.0,4.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [20-30),9.0,0.0,9.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [30-40),13.0,2.0,11.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [40-50),54.0,6.0,48.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [50-60),117.0,11.0,106.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [60-70),127.0,12.0,115.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [70-80),101.0,5.0,96.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [80-90),32.0,4.0,28.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Male × [90-100),6.0,0.0,6.0,False
+20261028,5,random_forest,race_x_gender_x_age,,,,,,,Other × Missing/Unknown × [70-80),1.0,0.0,1.0,False

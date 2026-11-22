@@ -1,0 +1,81 @@
+2026-12-08 18:09:58,763 INFO Loading UCI Diabetes 130, binary early-readmission task (five-fold CV)
+2026-12-08 18:09:58,792 INFO Loading UCI Diabetes 130, binary early-readmission task (five-fold CV)
+2026-12-08 18:09:58,793 INFO Loading UCI Diabetes 130, binary early-readmission task (five-fold CV)
+2026-12-08 18:09:59,519 INFO eligible encounters=101766, patients=71518, prevalence=0.1116, features=43
+2026-12-08 18:09:59,559 INFO eligible encounters=101766, patients=71518, prevalence=0.1116, features=43
+2026-12-08 18:09:59,588 INFO eligible encounters=101766, patients=71518, prevalence=0.1116, features=43
+2026-12-08 18:10:25,489 INFO seed=20261029 fold=1 train/val/test=61060/20354/20352 transformed=(61060, 591)
+2026-12-08 18:10:26,171 INFO seed=20261027 fold=1 train/val/test=61060/20352/20354 transformed=(61060, 586)
+2026-12-08 18:10:26,492 INFO seed=20261028 fold=1 train/val/test=61060/20352/20354 transformed=(61060, 589)
+2026-12-08 18:11:02,856 INFO seed=20261029 fold=1 model=logistic_regression completed
+2026-12-08 18:11:04,774 INFO seed=20261027 fold=1 model=logistic_regression completed
+2026-12-08 18:11:05,151 INFO seed=20261028 fold=1 model=logistic_regression completed
+2026-12-08 18:14:22,406 INFO seed=20261029 fold=1 model=random_forest completed
+2026-12-08 18:14:25,476 INFO seed=20261028 fold=1 model=random_forest completed
+2026-12-08 18:14:25,553 INFO seed=20261027 fold=1 model=random_forest completed
+2026-12-08 18:14:45,426 INFO seed=20261028 fold=1 model=xgboost completed
+2026-12-08 18:14:45,465 INFO seed=20261027 fold=1 model=xgboost completed
+2026-12-08 18:14:45,531 INFO seed=20261029 fold=1 model=xgboost completed
+2026-12-08 18:14:53,633 INFO seed=20261028 fold=2 train/val/test=61057/20356/20353 transformed=(61057, 587)
+2026-12-08 18:14:53,685 INFO seed=20261029 fold=2 train/val/test=61059/20355/20352 transformed=(61059, 595)
+2026-12-08 18:14:53,812 INFO seed=20261027 fold=2 train/val/test=61060/20353/20353 transformed=(61060, 590)
+2026-12-08 18:15:19,247 INFO seed=20261029 fold=2 model=logistic_regression completed
+2026-12-08 18:15:19,584 INFO seed=20261027 fold=2 model=logistic_regression completed
+2026-12-08 18:15:19,674 INFO seed=20261028 fold=2 model=logistic_regression completed
+2026-12-08 18:19:01,753 INFO seed=20261029 fold=2 model=random_forest completed
+2026-12-08 18:19:02,451 INFO seed=20261027 fold=2 model=random_forest completed
+2026-12-08 18:19:05,076 INFO seed=20261028 fold=2 model=random_forest completed
+2026-12-08 18:19:26,833 INFO seed=20261029 fold=2 model=xgboost completed
+2026-12-08 18:19:27,203 INFO seed=20261027 fold=2 model=xgboost completed
+2026-12-08 18:19:27,987 INFO seed=20261028 fold=2 model=xgboost completed
+2026-12-08 18:19:36,982 INFO seed=20261029 fold=3 train/val/test=61058/20354/20354 transformed=(61058, 593)
+2026-12-08 18:19:37,356 INFO seed=20261027 fold=3 train/val/test=61058/20354/20354 transformed=(61058, 586)
+2026-12-08 18:19:37,910 INFO seed=20261028 fold=3 train/val/test=61060/20354/20352 transformed=(61060, 589)
+2026-12-08 18:20:04,213 INFO seed=20261027 fold=3 model=logistic_regression completed
+2026-12-08 18:20:05,421 INFO seed=20261028 fold=3 model=logistic_regression completed
+2026-12-08 18:20:05,506 INFO seed=20261029 fold=3 model=logistic_regression completed
+2026-12-08 18:23:16,251 INFO seed=20261027 fold=3 model=random_forest completed
+2026-12-08 18:23:18,151 INFO seed=20261028 fold=3 model=random_forest completed
+2026-12-08 18:23:19,750 INFO seed=20261029 fold=3 model=random_forest completed
+2026-12-08 18:23:37,614 INFO seed=20261027 fold=3 model=xgboost completed
+2026-12-08 18:23:38,640 INFO seed=20261028 fold=3 model=xgboost completed
+2026-12-08 18:23:39,938 INFO seed=20261029 fold=3 model=xgboost completed
+2026-12-08 18:23:48,507 INFO seed=20261027 fold=4 train/val/test=61059/20354/20353 transformed=(61059, 591)
+2026-12-08 18:23:49,285 INFO seed=20261028 fold=4 train/val/test=61060/20352/20354 transformed=(61060, 595)
+2026-12-08 18:23:50,658 INFO seed=20261029 fold=4 train/val/test=61061/20354/20351 transformed=(61061, 596)
+2026-12-08 18:24:15,732 INFO seed=20261027 fold=4 model=logistic_regression completed
+2026-12-08 18:24:16,695 INFO seed=20261028 fold=4 model=logistic_regression completed
+2026-12-08 18:24:18,549 INFO seed=20261029 fold=4 model=logistic_regression completed
+2026-12-08 18:27:22,548 INFO seed=20261028 fold=4 model=random_forest completed
+2026-12-08 18:27:23,765 INFO seed=20261027 fold=4 model=random_forest completed
+2026-12-08 18:27:24,981 INFO seed=20261029 fold=4 model=random_forest completed
+2026-12-08 18:28:47,815 INFO seed=20261029 fold=4 model=xgboost completed
+2026-12-08 18:29:03,501 INFO seed=20261027 fold=4 model=xgboost completed
+2026-12-08 18:29:03,794 INFO seed=20261028 fold=4 model=xgboost completed
+2026-12-08 18:29:07,720 INFO seed=20261029 fold=5 train/val/test=61056/20353/20357 transformed=(61056, 595)
+2026-12-08 18:29:19,109 INFO seed=20261028 fold=5 train/val/test=61060/20353/20353 transformed=(61060, 585)
+2026-12-08 18:29:19,919 INFO seed=20261027 fold=5 train/val/test=61060/20354/20352 transformed=(61060, 600)
+2026-12-08 18:29:43,175 INFO seed=20261029 fold=5 model=logistic_regression completed
+2026-12-08 18:29:57,747 INFO seed=20261028 fold=5 model=logistic_regression completed
+2026-12-08 18:29:59,709 INFO seed=20261027 fold=5 model=logistic_regression completed
+2026-12-08 18:34:03,763 INFO seed=20261029 fold=5 model=random_forest completed
+2026-12-08 18:34:23,361 INFO seed=20261028 fold=5 model=random_forest completed
+2026-12-08 18:34:24,715 INFO seed=20261027 fold=5 model=random_forest completed
+2026-12-08 18:34:43,816 INFO seed=20261029 fold=5 model=xgboost completed
+2026-12-08 18:34:50,473 INFO seed=20261028 fold=5 model=xgboost completed
+2026-12-08 18:34:52,987 INFO seed=20261027 fold=5 model=xgboost completed
+2026-12-08 18:34:55,914 INFO seed=20261029 model=logistic_regression checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:02,768 INFO seed=20261028 model=logistic_regression checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:05,280 INFO seed=20261027 model=logistic_regression checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:07,971 INFO seed=20261029 model=random_forest checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:14,408 INFO seed=20261028 model=random_forest checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:17,098 INFO seed=20261027 model=random_forest checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:19,606 INFO seed=20261029 model=xgboost checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:26,099 INFO seed=20261028 model=xgboost checkpoint saved: 11 pooled conditions
+2026-12-08 18:35:28,795 INFO seed=20261027 model=xgboost checkpoint saved: 11 pooled conditions
+2026-12-08 18:39:24,000 INFO Five-fold CV aggregation complete in 29.4 minutes; pooled conditions=77
+2026-12-08 18:39:29,793 INFO Five-fold CV aggregation complete in 29.5 minutes; pooled conditions=88
+2026-12-08 18:39:35,084 INFO Five-fold CV aggregation complete in 29.6 minutes; pooled conditions=99
+2026-12-08 18:39:37,621 INFO Loading UCI Diabetes 130, binary early-readmission task (five-fold CV)
+2026-12-08 18:39:38,418 INFO eligible encounters=101766, patients=71518, prevalence=0.1116, features=43
+2026-12-08 18:43:05,049 INFO Five-fold CV aggregation complete in 3.5 minutes; pooled conditions=99

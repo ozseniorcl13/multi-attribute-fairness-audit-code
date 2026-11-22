@@ -1,0 +1,3 @@
+dataset,design,mean_roc_auc,mean_balanced_accuracy,mean_supported_three_way_groups_min100,min_supported_three_way_groups_min100,max_supported_three_way_groups_min100,mean_race_categories_supported,race_categories_supported,mean_record_coverage,mean_three_way_aod_min100
+Diabetes 130-US,repeated_single_split_60_20_20,0.6574466448596579,0.6099936332153939,8.0,8,8,1.0,Caucasian,0.630330734443742,0.1703854593310895
+Diabetes 130-US,five_fold_cv_combined_out_of_fold,0.6592050287305194,0.6126909684654657,23.0,23,23,2.0,AfricanAmerican; Caucasian,0.8931077177053238,0.25155778902408404

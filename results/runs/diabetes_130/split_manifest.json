@@ -1,0 +1,137 @@
+[
+  {
+    "seed": 20261027,
+    "fold": 1,
+    "train_n": 61060,
+    "validation_n": 20352,
+    "test_n": 20354,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261027,
+    "fold": 2,
+    "train_n": 61060,
+    "validation_n": 20353,
+    "test_n": 20353,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261027,
+    "fold": 3,
+    "train_n": 61058,
+    "validation_n": 20354,
+    "test_n": 20354,
+    "positive_test": 2272,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261027,
+    "fold": 4,
+    "train_n": 61059,
+    "validation_n": 20354,
+    "test_n": 20353,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261027,
+    "fold": 5,
+    "train_n": 61060,
+    "validation_n": 20354,
+    "test_n": 20352,
+    "positive_test": 2272,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261028,
+    "fold": 1,
+    "train_n": 61060,
+    "validation_n": 20352,
+    "test_n": 20354,
+    "positive_test": 2272,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261028,
+    "fold": 2,
+    "train_n": 61057,
+    "validation_n": 20356,
+    "test_n": 20353,
+    "positive_test": 2272,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261028,
+    "fold": 3,
+    "train_n": 61060,
+    "validation_n": 20354,
+    "test_n": 20352,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261028,
+    "fold": 4,
+    "train_n": 61060,
+    "validation_n": 20352,
+    "test_n": 20354,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261028,
+    "fold": 5,
+    "train_n": 61060,
+    "validation_n": 20353,
+    "test_n": 20353,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261029,
+    "fold": 1,
+    "train_n": 61060,
+    "validation_n": 20354,
+    "test_n": 20352,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261029,
+    "fold": 2,
+    "train_n": 61059,
+    "validation_n": 20355,
+    "test_n": 20352,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261029,
+    "fold": 3,
+    "train_n": 61058,
+    "validation_n": 20354,
+    "test_n": 20354,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261029,
+    "fold": 4,
+    "train_n": 61061,
+    "validation_n": 20354,
+    "test_n": 20351,
+    "positive_test": 2271,
+    "patient_overlap_n": 0
+  },
+  {
+    "seed": 20261029,
+    "fold": 5,
+    "train_n": 61056,
+    "validation_n": 20353,
+    "test_n": 20357,
+    "positive_test": 2273,
+    "patient_overlap_n": 0
+  }
+]

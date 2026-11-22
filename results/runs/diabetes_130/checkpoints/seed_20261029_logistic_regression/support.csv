@@ -1,0 +1,767 @@
+seed,fold,model,target_axis,supported_train_groups,pooled_train_encounters,reweigh_factor_max,reweigh_factor_min,combined_weight_max,combined_weight_min,support_group,train_n,train_positive_n,train_negative_n,used_as_mitigation_group
+20261029,1,logistic_regression,gender,2.0,1.0,1.0092554740346915,0.8883884703570258,1.0092573188554117,0.888390094244634,,,,,
+20261029,1,logistic_regression,gender,,,,,,,Female,32810.0,3691.0,29119.0,True
+20261029,1,logistic_regression,gender,,,,,,,Male,28249.0,3124.0,25125.0,True
+20261029,1,logistic_regression,gender,,,,,,,Missing/Unknown,1.0,0.0,1.0,False
+20261029,1,logistic_regression,race,4.0,1360.0,1.3843925511678992,0.9662922058911496,1.384392551167899,0.9662922058911494,,,,,
+20261029,1,logistic_regression,race,,,,,,,AfricanAmerican,11524.0,1297.0,10227.0,True
+20261029,1,logistic_regression,race,,,,,,,Asian,425.0,50.0,375.0,False
+20261029,1,logistic_regression,race,,,,,,,Caucasian,45601.0,5142.0,40459.0,True
+20261029,1,logistic_regression,race,,,,,,,Hispanic,1223.0,127.0,1096.0,True
+20261029,1,logistic_regression,race,,,,,,,Missing/Unknown,1352.0,109.0,1243.0,True
+20261029,1,logistic_regression,race,,,,,,,Other,935.0,90.0,845.0,False
+20261029,1,logistic_regression,age,8.0,522.0,2.0090075335735342,0.7468847015102168,2.0090075335735342,0.7468847015102168,,,,,
+20261029,1,logistic_regression,age,,,,,,,[0-10),87.0,1.0,86.0,False
+20261029,1,logistic_regression,age,,,,,,,[10-20),435.0,28.0,407.0,False
+20261029,1,logistic_regression,age,,,,,,,[20-30),1064.0,159.0,905.0,True
+20261029,1,logistic_regression,age,,,,,,,[30-40),2195.0,222.0,1973.0,True
+20261029,1,logistic_regression,age,,,,,,,[40-50),5872.0,668.0,5204.0,True
+20261029,1,logistic_regression,age,,,,,,,[50-60),10329.0,1004.0,9325.0,True
+20261029,1,logistic_regression,age,,,,,,,[60-70),13443.0,1454.0,11989.0,True
+20261029,1,logistic_regression,age,,,,,,,[70-80),15744.0,1842.0,13902.0,True
+20261029,1,logistic_regression,age,,,,,,,[80-90),10218.0,1258.0,8960.0,True
+20261029,1,logistic_regression,age,,,,,,,[90-100),1673.0,179.0,1494.0,True
+20261029,1,logistic_regression,race_x_gender,4.0,3935.0,1.1680621519816574,0.9744560876037377,1.1680621519816574,0.9744560876037377,,,,,
+20261029,1,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Female,7093.0,790.0,6303.0,True
+20261029,1,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Male,4431.0,507.0,3924.0,True
+20261029,1,logistic_regression,race_x_gender,,,,,,,Asian × Female,202.0,20.0,182.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Asian × Male,223.0,30.0,193.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Caucasian × Female,23739.0,2719.0,21020.0,True
+20261029,1,logistic_regression,race_x_gender,,,,,,,Caucasian × Male,21862.0,2423.0,19439.0,True
+20261029,1,logistic_regression,race_x_gender,,,,,,,Hispanic × Female,661.0,66.0,595.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Hispanic × Male,562.0,61.0,501.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Female,661.0,50.0,611.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Male,691.0,59.0,632.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Other × Female,454.0,46.0,408.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Other × Male,480.0,44.0,436.0,False
+20261029,1,logistic_regression,race_x_gender,,,,,,,Other × Missing/Unknown,1.0,0.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,18.0,9838.0,1.2004261641456568,0.8078022590991493,1.200426164145657,0.8078022590991494,,,,,
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),4.0,0.0,4.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),78.0,4.0,74.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),251.0,36.0,215.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),456.0,40.0,416.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),936.0,121.0,815.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1495.0,139.0,1356.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1446.0,155.0,1291.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1514.0,192.0,1322.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),756.0,83.0,673.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),157.0,20.0,137.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),4.0,0.0,4.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),50.0,6.0,44.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),105.0,13.0,92.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),274.0,31.0,243.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),731.0,101.0,630.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1061.0,115.0,946.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1038.0,121.0,917.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),816.0,87.0,729.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),306.0,29.0,277.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),46.0,4.0,42.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),2.0,0.0,2.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),4.0,0.0,4.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),11.0,0.0,11.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),19.0,3.0,16.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),26.0,0.0,26.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),49.0,4.0,45.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),56.0,8.0,48.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),32.0,5.0,27.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),3.0,0.0,3.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [20-30),1.0,0.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),1.0,0.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),19.0,0.0,19.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),59.0,6.0,53.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),55.0,11.0,44.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),58.0,10.0,48.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),26.0,3.0,23.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),4.0,0.0,4.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),40.0,1.0,39.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),152.0,8.0,144.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),394.0,76.0,318.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),711.0,79.0,632.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1800.0,196.0,1604.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3286.0,350.0,2936.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4717.0,496.0,4221.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6432.0,742.0,5690.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5213.0,662.0,4551.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),994.0,109.0,885.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),34.0,0.0,34.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),126.0,9.0,117.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),220.0,30.0,190.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),529.0,52.0,477.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1927.0,201.0,1726.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3763.0,352.0,3411.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5327.0,600.0,4727.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),6073.0,720.0,5353.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3469.0,421.0,3048.0,True
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),394.0,38.0,356.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),1.0,0.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),9.0,0.0,9.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),22.0,0.0,22.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),57.0,4.0,53.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),107.0,12.0,95.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),126.0,6.0,120.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),147.0,20.0,127.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),133.0,18.0,115.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),48.0,5.0,43.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),11.0,1.0,10.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),5.0,0.0,5.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),14.0,0.0,14.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),49.0,6.0,43.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),105.0,11.0,94.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),121.0,9.0,112.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),123.0,9.0,114.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),104.0,15.0,89.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),40.0,11.0,29.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),1.0,0.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [0-10),1.0,0.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),1.0,0.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),28.0,3.0,25.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),23.0,1.0,22.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),54.0,3.0,51.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),85.0,3.0,82.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),133.0,10.0,123.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),182.0,13.0,169.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),131.0,15.0,116.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),23.0,2.0,21.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),5.0,0.0,5.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),5.0,0.0,5.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),21.0,0.0,21.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),78.0,12.0,66.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),115.0,5.0,110.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),167.0,7.0,160.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),179.0,20.0,159.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),96.0,10.0,86.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),25.0,5.0,20.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [10-20),2.0,1.0,1.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [20-30),8.0,1.0,7.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [30-40),38.0,7.0,31.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [40-50),37.0,2.0,35.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [50-60),72.0,4.0,68.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [60-70),117.0,13.0,104.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [70-80),102.0,9.0,93.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [80-90),67.0,9.0,58.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [90-100),11.0,0.0,11.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [0-10),3.0,0.0,3.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [10-20),5.0,0.0,5.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [20-30),12.0,0.0,12.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [30-40),25.0,2.0,23.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [40-50),59.0,6.0,53.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [50-60),120.0,15.0,105.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [60-70),124.0,8.0,116.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [70-80),94.0,8.0,86.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [80-90),34.0,5.0,29.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [90-100),4.0,0.0,4.0,False
+20261029,1,logistic_regression,race_x_gender_x_age,,,,,,,Other × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261029,2,logistic_regression,gender,2.0,2.0,1.0033454189637552,0.8884030200298072,1.0033490865877885,0.8884062674939467,,,,,
+20261029,2,logistic_regression,gender,,,,,,,Female,32736.0,3664.0,29072.0,True
+20261029,2,logistic_regression,gender,,,,,,,Male,28321.0,3150.0,25171.0,True
+20261029,2,logistic_regression,gender,,,,,,,Missing/Unknown,2.0,0.0,2.0,False
+20261029,2,logistic_regression,race,4.0,1281.0,1.3244799464883403,0.9701447022601526,1.3244799464883406,0.9701447022601528,,,,,
+20261029,2,logistic_regression,race,,,,,,,AfricanAmerican,11614.0,1324.0,10290.0,True
+20261029,2,logistic_regression,race,,,,,,,Asian,397.0,40.0,357.0,False
+20261029,2,logistic_regression,race,,,,,,,Caucasian,45556.0,5107.0,40449.0,True
+20261029,2,logistic_regression,race,,,,,,,Hispanic,1255.0,139.0,1116.0,True
+20261029,2,logistic_regression,race,,,,,,,Missing/Unknown,1353.0,114.0,1239.0,True
+20261029,2,logistic_regression,race,,,,,,,Other,884.0,90.0,794.0,False
+20261029,2,logistic_regression,age,8.0,502.0,2.2408673578014704,0.7836225892797478,2.240867357801471,0.7836225892797479,,,,,
+20261029,2,logistic_regression,age,,,,,,,[0-10),95.0,2.0,93.0,False
+20261029,2,logistic_regression,age,,,,,,,[10-20),407.0,23.0,384.0,False
+20261029,2,logistic_regression,age,,,,,,,[20-30),962.0,137.0,825.0,True
+20261029,2,logistic_regression,age,,,,,,,[30-40),2277.0,276.0,2001.0,True
+20261029,2,logistic_regression,age,,,,,,,[40-50),5882.0,637.0,5245.0,True
+20261029,2,logistic_regression,age,,,,,,,[50-60),10501.0,1049.0,9452.0,True
+20261029,2,logistic_regression,age,,,,,,,[60-70),13477.0,1480.0,11997.0,True
+20261029,2,logistic_regression,age,,,,,,,[70-80),15548.0,1821.0,13727.0,True
+20261029,2,logistic_regression,age,,,,,,,[80-90),10237.0,1205.0,9032.0,True
+20261029,2,logistic_regression,age,,,,,,,[90-100),1673.0,184.0,1489.0,True
+20261029,2,logistic_regression,race_x_gender,4.0,3889.0,1.13316097938402,0.950748296888915,1.1331609793840203,0.9507482968889152,,,,,
+20261029,2,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Female,7022.0,785.0,6237.0,True
+20261029,2,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Male,4592.0,539.0,4053.0,True
+20261029,2,logistic_regression,race_x_gender,,,,,,,Asian × Female,204.0,19.0,185.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Asian × Male,193.0,21.0,172.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Caucasian × Female,23696.0,2687.0,21009.0,True
+20261029,2,logistic_regression,race_x_gender,,,,,,,Caucasian × Male,21860.0,2420.0,19440.0,True
+20261029,2,logistic_regression,race_x_gender,,,,,,,Hispanic × Female,680.0,66.0,614.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Hispanic × Male,575.0,73.0,502.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Female,680.0,57.0,623.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Male,672.0,57.0,615.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,1.0,0.0,1.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Other × Female,454.0,50.0,404.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Other × Male,429.0,40.0,389.0,False
+20261029,2,logistic_regression,race_x_gender,,,,,,,Other × Missing/Unknown,1.0,0.0,1.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,18.0,9763.0,1.214721084135983,0.8236919950180895,1.214721084135983,0.8236919950180895,,,,,
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),4.0,0.0,4.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),75.0,4.0,71.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),193.0,26.0,167.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),446.0,53.0,393.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),930.0,126.0,804.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1513.0,139.0,1374.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1490.0,163.0,1327.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1434.0,171.0,1263.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),779.0,88.0,691.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),158.0,15.0,143.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),5.0,0.0,5.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),54.0,4.0,50.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),111.0,14.0,97.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),285.0,38.0,247.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),767.0,88.0,679.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1098.0,110.0,988.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1081.0,134.0,947.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),847.0,111.0,736.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),304.0,37.0,267.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),40.0,3.0,37.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),1.0,0.0,1.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),3.0,0.0,3.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),7.0,0.0,7.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),17.0,1.0,16.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),34.0,2.0,32.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),55.0,4.0,51.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),49.0,7.0,42.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),34.0,5.0,29.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),3.0,0.0,3.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),3.0,0.0,3.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),15.0,0.0,15.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),44.0,5.0,39.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),45.0,3.0,42.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),63.0,9.0,54.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),19.0,4.0,15.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),4.0,0.0,4.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),42.0,0.0,42.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),150.0,9.0,141.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),364.0,66.0,298.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),740.0,98.0,642.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1800.0,185.0,1615.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3390.0,359.0,3031.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4734.0,511.0,4223.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6295.0,724.0,5571.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5191.0,624.0,4567.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),990.0,111.0,879.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),40.0,2.0,38.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),104.0,6.0,98.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),212.0,27.0,185.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),582.0,71.0,511.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1927.0,194.0,1733.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3801.0,391.0,3410.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5206.0,579.0,4627.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),6064.0,707.0,5357.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3505.0,394.0,3111.0,True
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),419.0,49.0,370.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),1.0,0.0,1.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),7.0,0.0,7.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),21.0,0.0,21.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),67.0,4.0,63.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),103.0,9.0,94.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),129.0,10.0,119.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),157.0,21.0,136.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),136.0,16.0,120.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),53.0,6.0,47.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),6.0,0.0,6.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),6.0,0.0,6.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),13.0,0.0,13.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),44.0,3.0,41.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),108.0,19.0,89.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),123.0,11.0,112.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),144.0,12.0,132.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),105.0,18.0,87.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),27.0,7.0,20.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),5.0,3.0,2.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),2.0,0.0,2.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),21.0,2.0,19.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),24.0,0.0,24.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),58.0,1.0,57.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),90.0,7.0,83.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),133.0,10.0,123.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),189.0,18.0,171.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),140.0,17.0,123.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),23.0,2.0,21.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),4.0,0.0,4.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),7.0,1.0,6.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),24.0,0.0,24.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),73.0,7.0,66.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),118.0,4.0,114.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),165.0,13.0,152.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),174.0,16.0,158.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),95.0,15.0,80.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),12.0,1.0,11.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [60-70),1.0,0.0,1.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [10-20),2.0,0.0,2.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [20-30),6.0,1.0,5.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [30-40),35.0,7.0,28.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [40-50),35.0,3.0,32.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [50-60),75.0,5.0,70.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [60-70),136.0,19.0,117.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [70-80),97.0,12.0,85.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [80-90),59.0,3.0,56.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [90-100),9.0,0.0,9.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [0-10),2.0,0.0,2.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [10-20),2.0,0.0,2.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [20-30),11.0,0.0,11.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [30-40),20.0,2.0,18.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [40-50),49.0,4.0,45.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [50-60),86.0,6.0,80.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [60-70),130.0,11.0,119.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [70-80),94.0,12.0,82.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [80-90),31.0,5.0,26.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [90-100),4.0,0.0,4.0,False
+20261029,2,logistic_regression,race_x_gender_x_age,,,,,,,Other × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261029,3,logistic_regression,gender,2.0,2.0,1.0122570314426038,0.8884011923089521,1.0122607317633066,0.8884044398727844,,,,,
+20261029,3,logistic_regression,gender,,,,,,,Female,32808.0,3617.0,29191.0,True
+20261029,3,logistic_regression,gender,,,,,,,Male,28248.0,3197.0,25051.0,True
+20261029,3,logistic_regression,gender,,,,,,,Missing/Unknown,2.0,0.0,2.0,False
+20261029,3,logistic_regression,race,4.0,1288.0,1.3767329546933007,0.9667679916305167,1.3767329546933007,0.9667679916305167,,,,,
+20261029,3,logistic_regression,race,,,,,,,AfricanAmerican,11573.0,1287.0,10286.0,True
+20261029,3,logistic_regression,race,,,,,,,Asian,400.0,41.0,359.0,False
+20261029,3,logistic_regression,race,,,,,,,Caucasian,45624.0,5151.0,40473.0,True
+20261029,3,logistic_regression,race,,,,,,,Hispanic,1253.0,138.0,1115.0,True
+20261029,3,logistic_regression,race,,,,,,,Missing/Unknown,1320.0,107.0,1213.0,True
+20261029,3,logistic_regression,race,,,,,,,Other,888.0,90.0,798.0,False
+20261029,3,logistic_regression,age,8.0,475.0,2.524258745392749,0.928055684758754,2.524258745392749,0.928055684758754,,,,,
+20261029,3,logistic_regression,age,,,,,,,[0-10),86.0,2.0,84.0,False
+20261029,3,logistic_regression,age,,,,,,,[10-20),389.0,19.0,370.0,False
+20261029,3,logistic_regression,age,,,,,,,[20-30),957.0,115.0,842.0,True
+20261029,3,logistic_regression,age,,,,,,,[30-40),2266.0,262.0,2004.0,True
+20261029,3,logistic_regression,age,,,,,,,[40-50),5680.0,580.0,5100.0,True
+20261029,3,logistic_regression,age,,,,,,,[50-60),10370.0,1039.0,9331.0,True
+20261029,3,logistic_regression,age,,,,,,,[60-70),13626.0,1517.0,12109.0,True
+20261029,3,logistic_regression,age,,,,,,,[70-80),15568.0,1833.0,13735.0,True
+20261029,3,logistic_regression,age,,,,,,,[80-90),10395.0,1250.0,9145.0,True
+20261029,3,logistic_regression,age,,,,,,,[90-100),1721.0,197.0,1524.0,True
+20261029,3,logistic_regression,race_x_gender,4.0,3861.0,1.1459654162104673,0.9800201882585511,1.1459654162104673,0.9800201882585511,,,,,
+20261029,3,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Female,7170.0,794.0,6376.0,True
+20261029,3,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Male,4403.0,493.0,3910.0,True
+20261029,3,logistic_regression,race_x_gender,,,,,,,Asian × Female,201.0,12.0,189.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Asian × Male,199.0,29.0,170.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Caucasian × Female,23626.0,2646.0,20980.0,True
+20261029,3,logistic_regression,race_x_gender,,,,,,,Caucasian × Male,21998.0,2505.0,19493.0,True
+20261029,3,logistic_regression,race_x_gender,,,,,,,Hispanic × Female,659.0,61.0,598.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Hispanic × Male,594.0,77.0,517.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Female,693.0,56.0,637.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Male,625.0,51.0,574.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,2.0,0.0,2.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Other × Female,459.0,48.0,411.0,False
+20261029,3,logistic_regression,race_x_gender,,,,,,,Other × Male,429.0,42.0,387.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,17.0,10398.0,1.2571774775499105,0.8875863720505619,1.2571774775499105,0.8875863720505619,,,,,
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),4.0,0.0,4.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),82.0,5.0,77.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),239.0,27.0,212.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),475.0,53.0,422.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),896.0,100.0,796.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1487.0,132.0,1355.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1506.0,172.0,1334.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1535.0,193.0,1342.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),778.0,94.0,684.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),168.0,18.0,150.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),4.0,0.0,4.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),47.0,2.0,45.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),86.0,14.0,72.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),277.0,32.0,245.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),701.0,69.0,632.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1064.0,122.0,942.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1084.0,119.0,965.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),766.0,89.0,677.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),320.0,43.0,277.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),54.0,3.0,51.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),2.0,0.0,2.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),4.0,0.0,4.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),8.0,0.0,8.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),15.0,1.0,14.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),25.0,0.0,25.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),44.0,1.0,43.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),60.0,7.0,53.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),39.0,3.0,36.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),3.0,0.0,3.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [20-30),1.0,0.0,1.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),3.0,0.0,3.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),13.0,0.0,13.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),50.0,6.0,44.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),49.0,10.0,39.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),60.0,12.0,48.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),18.0,1.0,17.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),5.0,0.0,5.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),38.0,1.0,37.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),128.0,6.0,122.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),364.0,53.0,311.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),689.0,79.0,610.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1703.0,174.0,1529.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3268.0,351.0,2917.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4811.0,525.0,4286.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6400.0,720.0,5680.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5172.0,610.0,4562.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),1053.0,127.0,926.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),35.0,1.0,34.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),103.0,6.0,97.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),195.0,21.0,174.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),610.0,81.0,529.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1912.0,185.0,1727.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3815.0,381.0,3434.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5299.0,604.0,4695.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),6008.0,743.0,5265.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3647.0,437.0,3210.0,True
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),374.0,46.0,328.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),9.0,0.0,9.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),23.0,0.0,23.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),58.0,5.0,53.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),101.0,10.0,91.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),130.0,8.0,122.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),148.0,20.0,128.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),132.0,13.0,119.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),48.0,4.0,44.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),10.0,1.0,9.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),7.0,0.0,7.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),15.0,0.0,15.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),47.0,5.0,42.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),103.0,20.0,83.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),119.0,10.0,109.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),164.0,18.0,146.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),101.0,15.0,86.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),37.0,9.0,28.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),1.0,0.0,1.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [0-10),1.0,0.0,1.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),2.0,0.0,2.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),16.0,0.0,16.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),32.0,2.0,30.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),64.0,3.0,61.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),102.0,6.0,96.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),139.0,9.0,130.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),174.0,14.0,160.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),145.0,21.0,124.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),18.0,1.0,17.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),3.0,0.0,3.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),3.0,0.0,3.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),18.0,0.0,18.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),78.0,11.0,67.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),120.0,5.0,115.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),142.0,10.0,132.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),151.0,9.0,142.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),95.0,15.0,80.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),15.0,1.0,14.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [60-70),1.0,0.0,1.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [10-20),2.0,0.0,2.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [20-30),4.0,0.0,4.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [30-40),33.0,4.0,29.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [40-50),38.0,2.0,36.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [50-60),77.0,5.0,72.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [60-70),118.0,17.0,101.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [70-80),105.0,11.0,94.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [80-90),67.0,9.0,58.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [90-100),15.0,0.0,15.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [0-10),3.0,0.0,3.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [10-20),4.0,0.0,4.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [20-30),7.0,0.0,7.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [30-40),16.0,1.0,15.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [40-50),56.0,5.0,51.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [50-60),113.0,13.0,100.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [60-70),121.0,12.0,109.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [70-80),75.0,7.0,68.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [80-90),29.0,4.0,25.0,False
+20261029,3,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [90-100),5.0,0.0,5.0,False
+20261029,4,logistic_regression,gender,2.0,2.0,1.0137501093934742,0.8884066752919212,1.013753814808015,0.8884099225566882,,,,,
+20261029,4,logistic_regression,gender,,,,,,,Female,32834.0,3707.0,29127.0,True
+20261029,4,logistic_regression,gender,,,,,,,Male,28225.0,3107.0,25118.0,True
+20261029,4,logistic_regression,gender,,,,,,,Missing/Unknown,2.0,0.0,2.0,False
+20261029,4,logistic_regression,race,4.0,1294.0,1.3746268634495162,0.9669004377675124,1.3746268634495165,0.9669004377675126,,,,,
+20261029,4,logistic_regression,race,,,,,,,AfricanAmerican,11480.0,1306.0,10174.0,True
+20261029,4,logistic_regression,race,,,,,,,Asian,380.0,42.0,338.0,False
+20261029,4,logistic_regression,race,,,,,,,Caucasian,45706.0,5139.0,40567.0,True
+20261029,4,logistic_regression,race,,,,,,,Hispanic,1226.0,128.0,1098.0,True
+20261029,4,logistic_regression,race,,,,,,,Missing/Unknown,1355.0,110.0,1245.0,True
+20261029,4,logistic_regression,race,,,,,,,Other,914.0,89.0,825.0,False
+20261029,4,logistic_regression,age,8.0,528.0,2.5617945846028527,0.7863609614429287,2.5617945846028527,0.7863609614429287,,,,,
+20261029,4,logistic_regression,age,,,,,,,[0-10),103.0,0.0,103.0,False
+20261029,4,logistic_regression,age,,,,,,,[10-20),425.0,23.0,402.0,False
+20261029,4,logistic_regression,age,,,,,,,[20-30),1057.0,150.0,907.0,True
+20261029,4,logistic_regression,age,,,,,,,[30-40),2279.0,265.0,2014.0,True
+20261029,4,logistic_regression,age,,,,,,,[40-50),5753.0,591.0,5162.0,True
+20261029,4,logistic_regression,age,,,,,,,[50-60),10353.0,989.0,9364.0,True
+20261029,4,logistic_regression,age,,,,,,,[60-70),13528.0,1544.0,11984.0,True
+20261029,4,logistic_regression,age,,,,,,,[70-80),15553.0,1849.0,13704.0,True
+20261029,4,logistic_regression,age,,,,,,,[80-90),10319.0,1242.0,9077.0,True
+20261029,4,logistic_regression,age,,,,,,,[90-100),1691.0,161.0,1530.0,True
+20261029,4,logistic_regression,race_x_gender,4.0,3875.0,1.1718811199019117,0.9429741016292835,1.1718811199019115,0.9429741016292833,,,,,
+20261029,4,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Female,6993.0,775.0,6218.0,True
+20261029,4,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Male,4487.0,531.0,3956.0,True
+20261029,4,logistic_regression,race_x_gender,,,,,,,Asian × Female,188.0,16.0,172.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Asian × Male,192.0,26.0,166.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Caucasian × Female,23852.0,2754.0,21098.0,True
+20261029,4,logistic_regression,race_x_gender,,,,,,,Caucasian × Male,21854.0,2385.0,19469.0,True
+20261029,4,logistic_regression,race_x_gender,,,,,,,Hispanic × Female,654.0,59.0,595.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Hispanic × Male,572.0,69.0,503.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Female,693.0,55.0,638.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Male,661.0,55.0,606.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Other × Female,454.0,48.0,406.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Other × Male,459.0,41.0,418.0,False
+20261029,4,logistic_regression,race_x_gender,,,,,,,Other × Missing/Unknown,1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,18.0,10368.0,1.2366896600346915,0.8255739167723888,1.2366896600346913,0.8255739167723886,,,,,
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),5.0,0.0,5.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),85.0,7.0,78.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),221.0,25.0,196.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),455.0,57.0,398.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),910.0,100.0,810.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1474.0,136.0,1338.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1432.0,156.0,1276.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1422.0,177.0,1245.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),819.0,100.0,719.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),170.0,17.0,153.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),6.0,0.0,6.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),35.0,2.0,33.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),101.0,15.0,86.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),291.0,40.0,251.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),762.0,103.0,659.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1023.0,98.0,925.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1074.0,134.0,940.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),845.0,105.0,740.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),306.0,32.0,274.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),44.0,2.0,42.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),5.0,0.0,5.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),6.0,0.0,6.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),13.0,3.0,10.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),29.0,2.0,27.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),44.0,3.0,41.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),44.0,5.0,39.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),42.0,3.0,39.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),3.0,0.0,3.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [0-10),1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [20-30),1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),13.0,0.0,13.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),52.0,7.0,45.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),45.0,5.0,40.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),58.0,12.0,46.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),19.0,2.0,17.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),3.0,0.0,3.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),51.0,0.0,51.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),157.0,9.0,148.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),429.0,79.0,350.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),736.0,96.0,640.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1714.0,160.0,1554.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3364.0,355.0,3009.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4732.0,543.0,4189.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6448.0,761.0,5687.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5214.0,656.0,4558.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),1007.0,95.0,912.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),32.0,0.0,32.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),121.0,5.0,116.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),222.0,27.0,195.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),601.0,64.0,537.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1895.0,176.0,1719.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3779.0,341.0,3438.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5340.0,618.0,4722.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),5954.0,714.0,5240.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3515.0,401.0,3114.0,True
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),395.0,39.0,356.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),2.0,0.0,2.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),11.0,0.0,11.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),22.0,1.0,21.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),59.0,1.0,58.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),87.0,8.0,79.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),124.0,9.0,115.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),156.0,22.0,134.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),138.0,14.0,124.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),47.0,4.0,43.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),8.0,0.0,8.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),7.0,0.0,7.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),12.0,0.0,12.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),39.0,1.0,38.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),136.0,24.0,112.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),113.0,11.0,102.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),139.0,12.0,127.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),90.0,12.0,78.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),31.0,6.0,25.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),5.0,3.0,2.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [0-10),1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),3.0,0.0,3.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),20.0,2.0,18.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),27.0,2.0,25.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),51.0,1.0,50.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),94.0,9.0,85.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),137.0,7.0,130.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),199.0,15.0,184.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),132.0,17.0,115.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),29.0,2.0,27.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),2.0,0.0,2.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),5.0,0.0,5.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),18.0,0.0,18.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),74.0,6.0,68.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),115.0,4.0,111.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),167.0,15.0,152.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),161.0,14.0,147.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),103.0,13.0,90.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),16.0,3.0,13.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [10-20),1.0,0.0,1.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [20-30),8.0,1.0,7.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [30-40),24.0,2.0,22.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [40-50),39.0,3.0,36.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [50-60),81.0,7.0,74.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [60-70),115.0,13.0,102.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [70-80),111.0,15.0,96.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [80-90),66.0,7.0,59.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [90-100),9.0,0.0,9.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [0-10),4.0,0.0,4.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [10-20),2.0,0.0,2.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [20-30),11.0,0.0,11.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [30-40),23.0,2.0,21.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [40-50),59.0,7.0,52.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [50-60),105.0,10.0,95.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [60-70),147.0,16.0,131.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [70-80),81.0,5.0,76.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [80-90),25.0,1.0,24.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [90-100),2.0,0.0,2.0,False
+20261029,4,logistic_regression,race_x_gender_x_age,,,,,,,Other × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261029,5,logistic_regression,gender,2.0,2.0,1.0026781429042806,0.8884139150943396,1.0026818079114004,0.8884171624408058,,,,,
+20261029,5,logistic_regression,gender,,,,,,,Female,32794.0,3668.0,29126.0,True
+20261029,5,logistic_regression,gender,,,,,,,Male,28260.0,3145.0,25115.0,True
+20261029,5,logistic_regression,gender,,,,,,,Missing/Unknown,2.0,0.0,2.0,False
+20261029,5,logistic_regression,race,4.0,1254.0,1.5180126798057165,0.9589008007381166,1.5180126798057167,0.9589008007381167,,,,,
+20261029,5,logistic_regression,race,,,,,,,AfricanAmerican,11503.0,1292.0,10211.0,True
+20261029,5,logistic_regression,race,,,,,,,Asian,346.0,32.0,314.0,False
+20261029,5,logistic_regression,race,,,,,,,Caucasian,45736.0,5193.0,40543.0,True
+20261029,5,logistic_regression,race,,,,,,,Hispanic,1189.0,108.0,1081.0,True
+20261029,5,logistic_regression,race,,,,,,,Missing/Unknown,1374.0,101.0,1273.0,True
+20261029,5,logistic_regression,race,,,,,,,Other,908.0,87.0,821.0,False
+20261029,5,logistic_regression,age,8.0,531.0,2.468842128537736,0.787618570100537,2.4688421285377355,0.7876185701005368,,,,,
+20261029,5,logistic_regression,age,,,,,,,[0-10),97.0,2.0,95.0,False
+20261029,5,logistic_regression,age,,,,,,,[10-20),434.0,22.0,412.0,False
+20261029,5,logistic_regression,age,,,,,,,[20-30),967.0,137.0,830.0,True
+20261029,5,logistic_regression,age,,,,,,,[30-40),2325.0,273.0,2052.0,True
+20261029,5,logistic_regression,age,,,,,,,[40-50),5754.0,569.0,5185.0,True
+20261029,5,logistic_regression,age,,,,,,,[50-60),10166.0,983.0,9183.0,True
+20261029,5,logistic_regression,age,,,,,,,[60-70),13532.0,1538.0,11994.0,True
+20261029,5,logistic_regression,age,,,,,,,[70-80),15860.0,1872.0,13988.0,True
+20261029,5,logistic_regression,age,,,,,,,[80-90),10265.0,1234.0,9031.0,True
+20261029,5,logistic_regression,age,,,,,,,[90-100),1656.0,183.0,1473.0,True
+20261029,5,logistic_regression,race_x_gender,4.0,3817.0,1.2985490429417856,0.9481700287235164,1.2985490429417856,0.9481700287235164,,,,,
+20261029,5,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Female,6940.0,755.0,6185.0,True
+20261029,5,logistic_regression,race_x_gender,,,,,,,AfricanAmerican × Male,4563.0,537.0,4026.0,True
+20261029,5,logistic_regression,race_x_gender,,,,,,,Asian × Female,176.0,12.0,164.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Asian × Male,170.0,20.0,150.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Caucasian × Female,23920.0,2765.0,21155.0,True
+20261029,5,logistic_regression,race_x_gender,,,,,,,Caucasian × Male,21816.0,2428.0,19388.0,True
+20261029,5,logistic_regression,race_x_gender,,,,,,,Hispanic × Female,645.0,48.0,597.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Hispanic × Male,544.0,60.0,484.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Female,678.0,47.0,631.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Male,694.0,54.0,640.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Missing/Unknown × Missing/Unknown,2.0,0.0,2.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Other × Female,435.0,41.0,394.0,False
+20261029,5,logistic_regression,race_x_gender,,,,,,,Other × Male,473.0,46.0,427.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,16.0,11552.0,1.253118579262646,0.8813683517910856,1.2531185792626458,0.8813683517910854,,,,,
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [0-10),3.0,0.0,3.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [10-20),73.0,2.0,71.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [20-30),210.0,23.0,187.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [30-40),419.0,43.0,376.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [40-50),920.0,94.0,826.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [50-60),1459.0,148.0,1311.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [60-70),1459.0,161.0,1298.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [70-80),1455.0,182.0,1273.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [80-90),782.0,85.0,697.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Female × [90-100),160.0,17.0,143.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [0-10),3.0,0.0,3.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [10-20),45.0,4.0,41.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [20-30),104.0,16.0,88.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [30-40),301.0,44.0,257.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [40-50),744.0,91.0,653.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [50-60),1063.0,115.0,948.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [60-70),1090.0,138.0,952.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [70-80),874.0,89.0,785.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [80-90),297.0,37.0,260.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,AfricanAmerican × Male × [90-100),42.0,3.0,39.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [0-10),1.0,0.0,1.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [10-20),1.0,0.0,1.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [20-30),2.0,0.0,2.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [30-40),7.0,0.0,7.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [40-50),12.0,1.0,11.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [50-60),28.0,2.0,26.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [60-70),40.0,1.0,39.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [70-80),50.0,6.0,44.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [80-90),32.0,2.0,30.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Female × [90-100),3.0,0.0,3.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [0-10),1.0,0.0,1.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [30-40),4.0,0.0,4.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [40-50),17.0,0.0,17.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [50-60),38.0,1.0,37.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [60-70),46.0,9.0,37.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [70-80),42.0,8.0,34.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [80-90),18.0,2.0,16.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Asian × Male × [90-100),4.0,0.0,4.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [0-10),45.0,0.0,45.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [10-20),155.0,9.0,146.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [20-30),405.0,81.0,324.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [30-40),744.0,95.0,649.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [40-50),1777.0,179.0,1598.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [50-60),3262.0,350.0,2912.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [60-70),4881.0,533.0,4348.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [70-80),6493.0,776.0,5717.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [80-90),5194.0,636.0,4558.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Female × [90-100),964.0,106.0,858.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [0-10),40.0,2.0,38.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [10-20),134.0,7.0,127.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [20-30),167.0,13.0,154.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [30-40),651.0,78.0,573.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [40-50),1877.0,169.0,1708.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [50-60),3661.0,326.0,3335.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [60-70),5188.0,623.0,4565.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [70-80),6145.0,731.0,5414.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [80-90),3536.0,431.0,3105.0,True
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Caucasian × Male × [90-100),417.0,48.0,369.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [0-10),1.0,0.0,1.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [10-20),8.0,0.0,8.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [20-30),29.0,1.0,28.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [30-40),55.0,2.0,53.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [40-50),91.0,5.0,86.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [50-60),125.0,5.0,120.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [60-70),152.0,18.0,134.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [70-80),122.0,9.0,113.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [80-90),54.0,7.0,47.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Female × [90-100),8.0,1.0,7.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [10-20),5.0,0.0,5.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [20-30),10.0,0.0,10.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [30-40),57.0,6.0,51.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [40-50),90.0,13.0,77.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [50-60),103.0,4.0,99.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [60-70),135.0,10.0,125.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [70-80),107.0,19.0,88.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [80-90),31.0,5.0,26.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Hispanic × Male × [90-100),6.0,3.0,3.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [10-20),3.0,0.0,3.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [20-30),20.0,1.0,19.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [30-40),20.0,1.0,19.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [40-50),64.0,1.0,63.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [50-60),97.0,8.0,89.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [60-70),135.0,6.0,129.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [70-80),184.0,18.0,166.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [80-90),132.0,10.0,122.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Female × [90-100),23.0,2.0,21.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [10-20),4.0,0.0,4.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [20-30),8.0,1.0,7.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [30-40),19.0,0.0,19.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [40-50),69.0,8.0,61.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [50-60),121.0,8.0,113.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [60-70),167.0,10.0,157.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [70-80),180.0,11.0,169.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [80-90),109.0,13.0,96.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Male × [90-100),17.0,3.0,14.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [60-70),1.0,0.0,1.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Missing/Unknown × Missing/Unknown × [70-80),1.0,0.0,1.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [10-20),2.0,0.0,2.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [20-30),9.0,1.0,8.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [30-40),25.0,2.0,23.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [40-50),40.0,3.0,37.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [50-60),95.0,6.0,89.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [60-70),100.0,14.0,86.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [70-80),106.0,12.0,94.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [80-90),49.0,3.0,46.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Female × [90-100),9.0,0.0,9.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [0-10),3.0,0.0,3.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [10-20),4.0,0.0,4.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [20-30),3.0,0.0,3.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [30-40),23.0,2.0,21.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [40-50),53.0,5.0,48.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [50-60),114.0,10.0,104.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [60-70),138.0,15.0,123.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [70-80),101.0,11.0,90.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [80-90),31.0,3.0,28.0,False
+20261029,5,logistic_regression,race_x_gender_x_age,,,,,,,Other × Male × [90-100),3.0,0.0,3.0,False

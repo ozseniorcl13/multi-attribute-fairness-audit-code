@@ -1,0 +1,14 @@
+dataset,attribute,source_field,categories_used,unknown_or_missing,in_three_way_groups
+Yale ED,Sex/gender,gender,Female; Male,None missing,yes
+Yale ED,Race,race,American Indian or Alaska Native; Asian; Black or African American; Native Hawaiian or Other Pacific Islander; Other; White or Caucasian,"""Patient Refused"", ""Unknown"" and ""Missing"" excluded from audits",yes
+Yale ED,Ethnicity,ethnicity,Recorded separately from race,Not used in the reported audits or in the three-way groups,no
+Yale ED,Age,age (years),18-39; 40-64; 65+,Missing values excluded from audits,yes
+BRFSS 2023,Sex,SEXVAR,Male (1); Female (2),Missing values excluded from audits,yes
+BRFSS 2023,Race/ethnicity,_RACEGR3,White non-Hispanic (1); Black non-Hispanic (2); Other race non-Hispanic (3); Multiracial non-Hispanic (4); Hispanic (5),Unknown/refused (9) and missing values excluded from audits,yes
+BRFSS 2023,Age,_AGE80,18-39; 40-64; 65+,Missing values excluded from audits,yes
+Diabetes 130-US,Sex/gender,gender,Female; Male,Unknown/Invalid (3 encounters) excluded from audits,yes
+Diabetes 130-US,Race,race,AfricanAmerican; Asian; Caucasian; Hispanic; Other,"Missing values (""?"" in the source, 2,273 encounters) excluded from audits",yes
+Diabetes 130-US,Age,age,Ten-year bands from [0-10) to [90-100),None missing,yes
+NHANES 2017-March 2020,Sex,RIAGENDR,Male (1); Female (2),None missing among adults,yes
+NHANES 2017-March 2020,Race/ethnicity,RIDRETH3,Mexican American (1); Other Hispanic (2); Non-Hispanic White (3); Non-Hispanic Black (4); Non-Hispanic Asian (6); Other/Multi-racial (7),None missing among adults,yes
+NHANES 2017-March 2020,Age,RIDAGEYR,20-39; 40-59; 60+ (adults aged 20 or older),Not applicable,yes
